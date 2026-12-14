@@ -12,7 +12,8 @@ SRC = pathlib.Path(__file__).parent
 DIST = SRC.parent / "dist"
 DIST.mkdir(exist_ok=True)
 
-PAGES = ["home", "about", "services", "projects", "skills", "contact", "privacy"]
+PAGES = ["home", "about", "services", "projects", "skills", "contact", "privacy",
+         "salon-website-design", "n8n-ai-automation-services"]
 
 css = (SRC / "style.css").read_text()
 header = (SRC / "header.html").read_text()
